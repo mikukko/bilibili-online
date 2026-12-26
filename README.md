@@ -1,5 +1,7 @@
 # bilibili-online
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 B站热门视频在线人数实时监控与 Banner 抓取展示。
 
 ## 致谢
