@@ -11,7 +11,7 @@
   },
   "keywords": ["bilibili", "banner", "animation"],
   "author": "",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "packageManager": "pnpm@10.28.2",
   "devDependencies": {
     "puppeteer": "^24.36.1"

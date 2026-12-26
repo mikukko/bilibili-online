@@ -140,3 +140,7 @@ node src/grab.js --schedule # 定时模式
 cd apps/worker
 python worker.py
 ```
+
+## 许可
+
+本项目的原创代码采用 [MITNC-1.1](LICENSE) 许可。第三方代码及素材遵循各自的许可。
